@@ -93,6 +93,7 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.02em; line-hei
 }
 .btn-ghost:hover { background: var(--surface-hover); border-color: rgba(45, 212, 191, 0.45); transform: translateY(-3px); }
 .btn svg { width: 18px; height: 18px; }
+.btn .platform-icon { width: 18px; height: 18px; border-radius: 4px; object-fit: contain; }
 
 /* Light sweep across primary buttons */
 .btn.shine::after {
@@ -306,6 +307,8 @@ h2 { font-size: clamp(30px, 3.6vw, 42px); font-weight: 700; }
   background: rgba(255, 255, 255, 0.05); border: 1px solid var(--border);
   transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1), box-shadow 0.4s ease, border-color 0.3s ease;
 }
+.ai-logo img { width: 34px; height: 34px; object-fit: contain; }
+.ai-logo img.logo-light { background: #fff; border-radius: 10px; padding: 4px; box-sizing: border-box; }
 .card:hover .card-icon, .ai-card:hover .ai-logo {
   transform: translateY(-5px) scale(1.14) rotate(-5deg);
   border-color: rgba(45, 212, 191, 0.45);
