@@ -22,10 +22,10 @@
   --chip-2: #0369a1;
   --mock-ring: rgba(15, 23, 42, 0.07);
   --blob-opacity: 0.35;
-  --btn-grad: linear-gradient(100deg, #a3e635 0%, #4ade80 50%, #16a34a 100%);
-  --btn-text: #052e16;
-  --btn-shadow: rgba(22, 163, 74, 0.4);
-  --btn-shadow-strong: rgba(22, 163, 74, 0.55);
+  --btn-grad: linear-gradient(100deg, #14b39d 0%, #0e8f7e 55%, #0b7466 100%);
+  --btn-text: #ffffff;
+  --btn-shadow: rgba(14, 143, 126, 0.4);
+  --btn-shadow-strong: rgba(14, 143, 126, 0.55);
   --radius: 18px;
   --font-body: "Inter", system-ui, sans-serif;
   --font-display: "Sora", system-ui, sans-serif;
@@ -165,6 +165,7 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.02em; line-hei
 /* Black-green icon is the default (light theme); white-green icon shows in dark theme */
 .brand-mark-light { display: none; }
 [data-theme="dark"] .brand-mark-light { display: block; }
+[data-theme="dark"] .brand-mark-dark { display: none; }
 .nav-links { display: flex; gap: 32px; }
 .nav-links a {
   position: relative; color: var(--text-dim); text-decoration: none;
