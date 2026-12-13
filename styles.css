@@ -512,11 +512,8 @@ h2 { font-size: clamp(30px, 3.6vw, 42px); font-weight: 700; }
   .section { padding: 72px 0; }
 }
 @media (max-width: 680px) {
-  .mock { width: 100%; grid-template-columns: 1fr; height: auto; min-height: 420px; }
-  .mock-sidebar { display: none; }
-  .float-chip { font-size: 15px; padding: 10px 20px; }
-  .chip-1 { right: 0; }
-  .chip-2 { left: 0; }
+  /* App mock is unreadable on small screens, hide it with its floating chips */
+  .hero-visual { display: none; }
   .grid-ai > * { flex: 0 1 100%; }
   .steps { grid-template-columns: 1fr; }
   .nav-links { display: none; }
