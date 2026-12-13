@@ -22,6 +22,10 @@
   --chip-2: #0369a1;
   --mock-ring: rgba(15, 23, 42, 0.07);
   --blob-opacity: 0.35;
+  --btn-grad: linear-gradient(100deg, #a3e635 0%, #4ade80 50%, #16a34a 100%);
+  --btn-text: #052e16;
+  --btn-shadow: rgba(22, 163, 74, 0.4);
+  --btn-shadow-strong: rgba(22, 163, 74, 0.55);
   --radius: 18px;
   --font-body: "Inter", system-ui, sans-serif;
   --font-display: "Sora", system-ui, sans-serif;
@@ -48,6 +52,10 @@
   --chip-2: #7dd3fc;
   --mock-ring: rgba(255, 255, 255, 0.04);
   --blob-opacity: 0.5;
+  --btn-grad: linear-gradient(100deg, #5eead4 0%, #38bdf8 55%, #818cf8 100%);
+  --btn-text: #06121a;
+  --btn-shadow: rgba(45, 212, 191, 0.45);
+  --btn-shadow-strong: rgba(45, 212, 191, 0.6);
 }
 
 * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -113,11 +121,11 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.02em; line-hei
 .btn-sm { padding: 8px 20px; font-size: 14px; }
 .btn-lg { padding: 14px 30px; font-size: 16px; }
 .btn-primary {
-  background: var(--grad); background-size: 160% 100%; color: #06121a;
-  box-shadow: 0 8px 24px -6px rgba(45, 212, 191, 0.45);
+  background: var(--btn-grad); background-size: 160% 100%; color: var(--btn-text);
+  box-shadow: 0 8px 24px -6px var(--btn-shadow);
   animation: gradflow 6s ease infinite;
 }
-.btn-primary:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 16px 40px -8px rgba(45, 212, 191, 0.6); }
+.btn-primary:hover { transform: translateY(-3px) scale(1.02); box-shadow: 0 16px 40px -8px var(--btn-shadow-strong); }
 .btn-ghost {
   background: var(--surface); color: var(--text);
   border-color: var(--border-strong); backdrop-filter: blur(8px);
@@ -154,6 +162,9 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.02em; line-hei
   color: var(--text); text-decoration: none;
 }
 .brand-mark { width: 44px; height: 44px; object-fit: contain; display: block; }
+.brand-mark-dark { display: none; }
+[data-theme="dark"] .brand-mark-light { display: none; }
+[data-theme="dark"] .brand-mark-dark { display: block; }
 .nav-links { display: flex; gap: 32px; }
 .nav-links a {
   position: relative; color: var(--text-dim); text-decoration: none;
