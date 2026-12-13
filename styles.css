@@ -162,9 +162,9 @@ h1, h2, h3 { font-family: var(--font-display); letter-spacing: -0.02em; line-hei
   color: var(--text); text-decoration: none;
 }
 .brand-mark { width: 44px; height: 44px; object-fit: contain; display: block; }
-.brand-mark-dark { display: none; }
-[data-theme="dark"] .brand-mark-light { display: none; }
-[data-theme="dark"] .brand-mark-dark { display: block; }
+/* Black-green icon is the default (light theme); white-green icon shows in dark theme */
+.brand-mark-light { display: none; }
+[data-theme="dark"] .brand-mark-light { display: block; }
 .nav-links { display: flex; gap: 32px; }
 .nav-links a {
   position: relative; color: var(--text-dim); text-decoration: none;
