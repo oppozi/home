@@ -1,4 +1,4 @@
-// Oppozi landing — nav, scroll reveals, interactive mock, tilt & spotlight
+// Oppozi landing, nav, scroll reveals, interactive mock, tilt & spotlight
 
 // Sticky nav blur
 const nav = document.getElementById("nav");
