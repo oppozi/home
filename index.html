@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Oppozi | Find jobs that fit you. Free, forever.</title>
+<meta name="description" content="Oppozi (opportunity made easy) scans hiring sites for roles that match you, scores your fit like the AI that reads your CV, and writes the CV that matches, free." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" type="image/png" href="assets/favicon.png" />
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+</head>
+<body>
+
+<header class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="brand">
+      <img class="brand-mark" src="assets/icon.png" alt="Oppozi" />
+      Oppozi
+    </a>
+    <nav class="nav-links">
+      <a href="#features">Features</a>
+      <a href="#ai">AI</a>
+      <a href="#how">How it works</a>
+    </nav>
+    <a href="#download" class="btn btn-primary btn-sm">Download</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="aurora" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+    <span class="blob blob-3"></span>
+  </div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+  <div class="container hero-inner">
+    <div class="hero-copy">
+      <span class="pill anim-in" style="--i:0">100% free · macOS, Windows &amp; Linux</span>
+      <h1 class="anim-in" style="--i:1">Oppozi<span class="subtitle">opportunity made easy</span><span class="grad">Find jobs that fit you. Free, forever.</span></h1>
+      <p class="lead anim-in" style="--i:2">Oppozi scans hiring sites for roles that match your profile, scores your fit the way the AI that reads your CV will, and writes the CV that matches, at no cost.</p>
+      <div class="hero-cta anim-in" style="--i:3">
+        <a href="#download" class="btn btn-primary btn-lg shine">
+          <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3v12m0 0 4-4m-4 4-4-4M4 19h16" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Download Oppozi
+        </a>
+        <a href="#features" class="btn btn-ghost btn-lg">See what it does</a>
+      </div>
+      <p class="hero-note anim-in" style="--i:4">No account needed · Works with the AI model you trust</p>
+    </div>
+
+    <div class="hero-visual anim-in" style="--i:3">
+      <div class="mock" id="mock" aria-label="Oppozi app preview">
+        <div class="mock-sidebar">
+          <div class="mock-brand"><img src="assets/icon.png" alt="" aria-hidden="true" /> Oppozi</div>
+          <div class="mock-nav">
+            <button type="button" data-view="dashboard">Dashboard</button>
+            <button type="button" data-view="profile">My Profile</button>
+            <button type="button" class="active" data-view="jobs">Jobs</button>
+            <button type="button" data-view="scan">Scan Jobs</button>
+            <button type="button" data-view="cvs">Tailored CVs</button>
+            <button type="button" data-view="settings">Settings</button>
+          </div>
+        </div>
+        <div class="mock-main">
+          <div class="mock-view" data-view="dashboard">
+            <div class="mock-title">Dashboard</div>
+            <div class="mock-stats">
+              <div class="mock-stat"><strong>24</strong><span>jobs tracked</span></div>
+              <div class="mock-stat"><strong>4.2 / 5</strong><span>average fit</span></div>
+            </div>
+            <div class="mock-job">
+              <div class="mock-job-name">Next step</div>
+              <div class="mock-job-meta"><span class="fit-badge">CV ready</span><span class="mock-chip">Send to Acme Corp</span></div>
+            </div>
+          </div>
+          <div class="mock-view" data-view="profile">
+            <div class="mock-title">My Profile</div>
+            <div class="mock-job">
+              <div class="mock-job-name">Alex Morgan · Frontend Engineer</div>
+              <div class="mock-job-meta">
+                <span class="mock-chip">React</span><span class="mock-chip">TypeScript</span><span class="mock-chip">CSS</span><span class="mock-chip">Node.js</span>
+              </div>
+            </div>
+            <div class="mock-job">
+              <div class="mock-job-name">Experience · 6 years</div>
+              <div class="mock-job-meta"><span class="fit-badge">Resume loaded</span></div>
+            </div>
+          </div>
+          <div class="mock-view active" data-view="jobs">
+            <div class="mock-title">Jobs</div>
+            <div class="mock-job">
+              <div class="mock-job-name">Senior Frontend Engineer · Remote</div>
+              <div class="mock-job-meta">
+                <span class="fit-badge">4.6 / 5 · Strong fit</span>
+                <span class="mock-chip">CV ready</span>
+              </div>
+            </div>
+            <div class="mock-job">
+              <div class="mock-job-name">Product Designer · Hybrid</div>
+              <div class="mock-job-meta">
+                <span class="fit-badge mid">3.1 / 5 · Close</span>
+                <span class="mock-chip">Gap: SQL</span>
+              </div>
+            </div>
+            <div class="mock-job">
+              <div class="mock-job-name">UX Engineer · Remote</div>
+              <div class="mock-job-meta">
+                <span class="fit-badge">4.2 / 5 · Strong fit</span>
+                <span class="mock-chip">From scan</span>
+              </div>
+            </div>
+          </div>
+          <div class="mock-view" data-view="scan">
+            <div class="mock-title">Scan Jobs</div>
+            <div class="mock-job">
+              <div class="mock-job-name">RemoteOK</div>
+              <div class="mock-job-meta"><span class="fit-badge">5 new</span><span class="mock-chip">2m ago</span></div>
+            </div>
+            <div class="mock-job">
+              <div class="mock-job-name">Remotive</div>
+              <div class="mock-job-meta"><span class="fit-badge">3 new</span><span class="mock-chip">2m ago</span></div>
+            </div>
+            <div class="mock-job">
+              <div class="mock-job-name">We Work Remotely</div>
+              <div class="mock-job-meta"><span class="mock-chip">Scanning…</span></div>
+            </div>
+          </div>
+          <div class="mock-view" data-view="cvs">
+            <div class="mock-title">Tailored CVs</div>
+            <div class="mock-job">
+              <div class="mock-job-name">cv-senior-frontend-acme.docx</div>
+              <div class="mock-job-meta"><span class="fit-badge">Matched 4.6</span><span class="mock-chip">Download</span></div>
+            </div>
+            <div class="mock-job">
+              <div class="mock-job-name">cv-ux-engineer-remote.docx</div>
+              <div class="mock-job-meta"><span class="fit-badge">Matched 4.2</span><span class="mock-chip">Download</span></div>
+            </div>
+          </div>
+          <div class="mock-view" data-view="settings">
+            <div class="mock-title">Settings</div>
+            <div class="mock-job">
+              <div class="mock-job-name">AI model</div>
+              <div class="mock-job-meta"><span class="mock-chip">OpenAI-compatible</span><span class="fit-badge">Connected ✓</span></div>
+            </div>
+            <div class="mock-job">
+              <div class="mock-job-name">Language</div>
+              <div class="mock-job-meta"><span class="mock-chip">Multi-language support</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="float-chip chip-1">✓ CV tailored</div>
+      <div class="float-chip chip-2">⟳ 12 jobs scanned</div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="features">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow reveal">Features</span>
+      <h2 class="reveal">Everything a serious job hunt needs.</h2>
+    </div>
+    <div class="grid grid-ai">
+      <article style="--d:0" class="card tilt reveal">
+        <div class="card-icon">👤</div>
+        <h3>Your profile, one source of truth</h3>
+        <p>Skills, experience and education in one place, the foundation every score and CV is built from.</p>
+      </article>
+      <article style="--d:1" class="card tilt reveal">
+        <div class="card-icon">📡</div>
+        <h3>Auto job scanning</h3>
+        <p>Sweep multiple hiring sites automatically. New openings surface in your app. No refresh, no tabs.</p>
+      </article>
+      <article style="--d:2" class="card tilt reveal">
+        <div class="card-icon">🧬</div>
+        <h3>Specialized CV creation</h3>
+        <p>One click generates a CV rewritten for a specific job description, saved as a file ready to send.</p>
+      </article>
+      <article style="--d:3" class="card tilt reveal featured">
+        <div class="card-icon">🎯</div>
+        <h3>Fit that mirrors hiring AI</h3>
+        <p>A job-evaluation algorithm modeled on how ATS and hiring AIs parse resumes. See your score before the system does.</p>
+      </article>
+      <article style="--d:4" class="card tilt reveal">
+        <div class="card-icon">💡</div>
+        <h3>Smart recommendations</h3>
+        <p>Know exactly what's holding you back, the missing skill or reframe, and what to fix next.</p>
+      </article>
+      <article style="--d:5" class="card tilt reveal">
+        <div class="card-icon">🔒</div>
+        <h3>Private by default</h3>
+        <p>Your data never leaves your device. No account, no telemetry.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="ai">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow reveal">AI, on your terms</span>
+      <h2 class="reveal">Bring your own model. <span class="grad">All of them work.</span></h2>
+      <p class="section-sub reveal">Point Oppozi at any OpenAI-compatible endpoint, local or cloud, and test the connection before you start.</p>
+    </div>
+    <div class="grid grid-4">
+      <div style="--d:0" class="ai-card tilt reveal">
+        <div class="ai-logo">🤖</div>
+        <h3>DYI models</h3>
+        <p>Ollama, LM Studio, vLLM. Run fully local, fully private.</p>
+      </div>
+      <div style="--d:1" class="ai-card tilt reveal">
+        <div class="ai-logo">✨</div>
+        <h3>Gemini</h3>
+        <p>Google's frontier models, ready out of the box.</p>
+      </div>
+      <div style="--d:2" class="ai-card tilt reveal">
+        <div class="ai-logo">🟢</div>
+        <h3>ChatGPT / OpenAI</h3>
+        <p>GPT-class quality via any OpenAI-compatible API.</p>
+      </div>
+      <div style="--d:3" class="ai-card tilt reveal">
+        <div class="ai-logo">🌐</div>
+        <h3>Any base URL</h3>
+        <p>It's any OpenAI-compatible endpoint: vLLM, a server you host, or a gateway like OpenRouter.</p>
+      </div>
+    </div>
+    <div class="lang-marquee reveal" aria-hidden="true">
+      <div class="lang-track"><span>🇬🇧 English</span><span>🇪🇸 Español</span><span>🇯🇵 日本語</span><span>🇫🇷 Français</span><span>🇨🇳 中文</span><span>🇬🇧 English</span><span>🇪🇸 Español</span><span>🇯🇵 日本語</span><span>🇫🇷 Français</span><span>🇨🇳 中文</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="how">
+  <div class="container">
+    <div class="section-head">
+      <span class="eyebrow reveal">How it works</span>
+      <h2 class="reveal">Four steps to a stronger application.</h2>
+    </div>
+    <ol class="steps">
+      <li class="reveal"><span class="step-num">1</span><h3>Connect your AI</h3><p>Any OpenAI-compatible endpoint. Test it in seconds.</p></li>
+      <li class="reveal"><span class="step-num">2</span><h3>Build your profile</h3><p>Your skills and resume, all in one place.</p></li>
+      <li class="reveal"><span class="step-num">3</span><h3>Scan &amp; score</h3><p>Auto-scan job boards. Every job gets a hiring-AI fit score.</p></li>
+      <li class="reveal"><span class="step-num">4</span><h3>Apply tailored</h3><p>Generate a job-specific CV, save it, send it.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="section section-cta" id="download">
+  <div class="aurora aurora-cta" aria-hidden="true">
+    <span class="blob blob-1"></span>
+    <span class="blob blob-2"></span>
+  </div>
+  <div class="container">
+    <div class="cta-card reveal">
+      <h2>Ready for more interviews?</h2>
+      <p>Oppozi — opportunity made easy. Download free, and run it with the AI model you already trust.</p>
+      <div class="cta-buttons">
+        <a href="dist/Oppozi-0.1.3-arm64.dmg" download class="btn btn-primary btn-lg shine">Download for macOS</a>
+        <a href="dist/Oppozi Setup 0.1.3.exe" download class="btn btn-primary btn-lg shine">Download for Windows</a>
+        <a href="dist/Oppozi-0.1.3-arm64-mac.zip" download class="btn btn-ghost btn-lg">macOS (zip)</a>
+      </div>
+      <p class="cta-note">No account · Your data stays local · No lock-in</p>
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container footer-inner">
+    <span class="brand">Oppozi</span>
+    <nav>
+      <a href="#features">Features</a>
+      <a href="#ai">AI</a>
+      <a href="#how">How it works</a>
+      <a href="#download">Download</a>
+    </nav>
+    <nav class="footer-legal">
+      <a href="terms.html">Terms</a>
+      <a href="privacy.html">Privacy</a>
+    </nav>
+    <p>© 2026 Oppozi · opportunity made easy. Free for job seekers.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
